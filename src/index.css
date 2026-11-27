@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* font  */
+@font-face {
+  font-family: "JosefinSans";
+  src: url(../public/font/Josefin_Sans/JosefinSans.eot);
+  src: url(../public/font/Josefin_Sans/JosefinSans.ttf);
+  src: url(../public/font/Josefin_Sans/JosefinSans.woff);
+  src: url(../public/font/Josefin_Sans/JosefinSans.woff2);
+}
+
+@font-face {
+  font-family: "Playfair";
+  src: url(../public/font/Playfair_Display/Playfair.woff);
+  src: url(../public/font/Playfair_Display/Playfair.woff);
+  src: url(../public/font/Playfair_Display/Playfair.woff2);
+}
+
+/* swiper banner */
+.swiper {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.mySwiper {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-top: 180px;
+  padding-bottom: 50px;
+}
+.mySwiper .swiper-slide {
+  background-position: center;
+  background-size: cover;
+  width: 500px;
+  height: 400px;
+}
+
+.mySwiper .swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* product detail */
+
+.img-detail {
+  --s: 25px;
+  --w: 400px;
+  width: round(var(--w), 4 * var(--s));
+  height: auto;
+  aspect-ratio: 1;
+  padding: var(--s);
+  border: var(--s) solid #0a0a0a00;
+  box-sizing: border-box;
+  background: #9a9c72be;
+  border-radius: calc(2.5 * var(--s));
+  mask:
+    radial-gradient(calc(sqrt(2) * var(--s)), #000 calc(100% - 1px), #0000),
+    conic-gradient(#000 0 0) content-box,
+    radial-gradient(calc(sqrt(2) * var(--s)), #0000 100%, #000 calc(100% + 1px))
+      var(--s) var(--s) padding-box;
+  mask-size: calc(var(--s) * 4) calc(var(--s) * 4);
+}
+
+/* Register form */
+
+.login {
+  --r: 25px;
+  width: 35%;
+  height: auto;
+  aspect-ratio: 1;
+  margin: auto;
+  padding-left: 6px;
+  padding-right: 6px;
+  padding: calc(1.5 * var(--r));
+  background: #4f1a2127;
+  mask:
+    linear-gradient(#000 0 0) no-repeat 50% / calc(100% - 2 * var(--r))
+      calc(100% - 2 * var(--r)),
+    radial-gradient(farthest-side, #000 97%, #0000) 0 0 / calc(2 * var(--r))
+      calc(2 * var(--r)) round;
+}
+
+/* contact */
+
+.contact {
+  --r: 20px; 
+  height: 250px;
+  aspect-ratio: 1.5;
+  padding: var(--r);
+  margin-left: 500px;
+  background: #9a9c72be;
+  mask:
+    radial-gradient(50% 50%, #0000 66%, #000 67%) round var(--r) var(--r) /
+      calc(2 * var(--r)) calc(2 * var(--r)),
+    conic-gradient(#000 0 0) content-box;
+}
