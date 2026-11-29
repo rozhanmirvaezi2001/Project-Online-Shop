@@ -46,6 +46,7 @@ const ProductsPage = () => {
           </div>
         )}
       </section>
+      
     </div>
   );
 };

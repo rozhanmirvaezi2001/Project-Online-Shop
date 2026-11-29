@@ -2,28 +2,15 @@ import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 
-const schema = z
-  .object({
-    firstName: z
-      .string()
-      .min(2, "نام باید حداقل ۲ حرف باشد")
-      .min(1, "پرکردن این فیلد الزامیست"),
-    lastName: z
-      .string()
-      .min(2, "نام خانوادگی باید حداقل ۲ حرف باشد")
-      .min(1, "پرکردن این فیلد الزامیست"),
+const schema = z.object({
+    firstName: z.string().min(2, "نام باید حداقل ۲ حرف باشد").min(1, "پرکردن این فیلد الزامیست"),
+    lastName: z.string().min(2, "نام خانوادگی باید حداقل ۲ حرف باشد").min(1, "پرکردن این فیلد الزامیست"),
     email: z.string().email("ایمیل معتبر نیست"),
-    password: z
-      .string()
-      .min(8, "رمز باید حداقل ۸ کاراکتر باشد")
-      .min(1, "پرکردن این فیلد الزامیست"),
+    password: z.string().min(8, "رمز باید حداقل ۸ کاراکتر باشد").min(1, "پرکردن این فیلد الزامیست"),
     confirmPassword: z.string().min(1, "تکرار رمز را وارد کنید"),
-    gender: z.enum(["male", "female"], {
-      errorMap: () => ({ message: "جنسیت را انتخاب کنید" }),
+    gender: z.enum(["male", "female"], { errorMap: () => ({ message: "جنسیت را انتخاب کنید" }),
     }),
-  })
-
-  .refine((data) => data.password === data.confirmPassword, {
+  }) .refine((data) => data.password === data.confirmPassword, {
     message: "رمز عبور یکسان نیست",
     path: ["confirmPassword"],
   });
@@ -50,6 +37,7 @@ function RegisterForm() {
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} noValidate className="login ">
+
       <h2 className="text-[40px] font-[JosefinSans] text-[#682c34] text-shadow-lg border-b-2 font-bold mb-10 ">
         Log In
       </h2>
@@ -90,7 +78,7 @@ function RegisterForm() {
 
         <div>
           <label className="text-[18px] font-bold mb-8  text-[#484a2c] font-[Playfair]">
-           Password
+            Password
           </label>
           <input
             type="password"
@@ -143,7 +131,9 @@ function RegisterForm() {
         >
           {isSubmitting ? " Submitting..." : "Submit "}
         </button>
+
       </fieldset>
+      
     </form>
   );
 }
