@@ -1,16 +1,34 @@
-# React + Vite
+# Online Shop
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An online store built with React and the Fake Store API.
 
-Currently, two official plugins are available:
+## Pages and Sections
+- Header and Footer
+- Products page with category filter in Home page
+- Search bar with results pag
+- Products page
+- Product details page
+- Shopping cart icon in the header
+- Cart page: add, decrease and remove items, and total price
+- Login page
+- About Us page
+- Contact Us page
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies
+- React
+- Vite
+- Tailwind CSS
+- React Router
+- React Query
+- Axios
+- React Hook Form
+- Zod
+- Swiper
+- CSS Shapes collection
 
-## React Compiler
+## Coming soon:
+- responsive design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run locally
+- npm install
+- npm run dev
